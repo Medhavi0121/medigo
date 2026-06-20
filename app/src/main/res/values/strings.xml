@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">MediGo</string>
+    <string name="side_nav_home">Home</string>
+    <string name="side_nav_find_doctor">Find Doctor</string>
+    <string name="side_nav_hospitals">Hospitals</string>
+    <string name="side_nav_my_appointments">My Appointments</string>
+    <string name="side_nav_my_bookings">My Bookings</string>
+    <string name="side_nav_nearby_hospital">Nearby Hospital</string>
+    <string name="side_nav_profile">Profile</string>
+    <string name="side_nav_settings">Settings</string>
+    <string name="side_nav_logout">Logout</string>
+    <string name="side_nav_login">login</string>
+    <string name="bottom_nav_home">Home</string>
+    <string name="bottom_nav_doctor_type">Doctor Type</string>
+    <string name="bottom_nav_my_bookings">My Bookings</string>
+    <string name="bottom_nav_profile">Profile</string>
+    <string name="search_services_or_doctors">Search Services or Doctors</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="bottom_nav_title_category">Category</string>
+
+</resources>

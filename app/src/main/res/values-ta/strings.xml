@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MediGo</string>
+    <string name="side_nav_home">முகப்பு</string>
+    <string name="side_nav_find_doctor">மருத்துவரைத் தேடுங்கள்</string>
+    <string name="side_nav_my_appointments">எனது நியமனங்கள்</string>
+    <string name="side_nav_my_bookings">எனது முன்பதிவுகள்</string>
+    <string name="side_nav_profile">சுயவிவரம்</string>
+    <string name="side_nav_settings">அமைப்புகள்</string>
+    <string name="side_nav_logout">வெளியேறு</string>
+    <string name="side_nav_login">உள்நுழைய</string>
+    <string name="bottom_nav_home">முகப்பு</string>
+    <string name="bottom_nav_my_bookings">முன்பதிவுகள்</string>
+    <string name="bottom_nav_profile">சுயவிவரம்</string>
+    <string name="bottom_nav_title_category">வகை</string>
+    <string name="search_services_or_doctors">சேவைகள் அல்லது மருத்துவர்களைத் தேடுங்கள்</string>
+</resources>

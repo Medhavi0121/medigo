@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:id="@+id/side_nav_group_main"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/side_nav_home"
+            android:icon="@drawable/family_home_24px"
+            android:title="@string/side_nav_home" />
+
+        <item
+            android:id="@+id/side_nav_profile"
+            android:icon="@drawable/person_raised_hand_24px"
+            android:title="@string/side_nav_profile" />
+
+        <item
+            android:id="@+id/side_nav_find_doctor"
+            android:icon="@drawable/badge_24px"
+            android:title="@string/side_nav_find_doctor" />
+
+
+        <item
+            android:id="@+id/side_nav_my_appointments"
+            android:icon="@drawable/event_available_24px"
+            android:checkable="true"
+            android:checked="true"
+            android:title="@string/side_nav_my_appointments" />
+
+        <item
+            android:id="@+id/side_nav_my_bookings"
+            android:icon="@drawable/assignment_24px"
+            android:title="@string/side_nav_my_bookings" />
+
+        <item
+            android:id="@+id/side_nav_settings"
+            android:icon="@drawable/settings_heart_24px"
+            android:title="@string/side_nav_settings" />
+    </group>
+
+    <group
+        android:id="@+id/side_nav_group_auth">
+
+        <item
+            android:id="@+id/side_nav_login"
+            android:icon="@drawable/login_24px"
+            android:title="@string/side_nav_login" />
+
+        <item
+            android:id="@+id/side_nav_logout"
+            android:icon="@drawable/logout_24px"
+            android:title="@string/side_nav_logout" />
+    </group>
+
+</menu>

@@ -1,0 +1,33 @@
+<resources>
+
+    <!-- Primary -->
+    <color name="primary">#2F6FD6</color>
+
+    <!-- Light Theme -->
+    <color name="light_bg">#F1F5F9</color>
+    <color name="card_light">#FFFFFF</color>
+
+    <!-- Dark Theme -->
+    <color name="dark_bg">#0F172A</color>
+    <color name="card_dark">#1E293B</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF7A</color>
+    <color name="warning">#F5A623</color>
+    <color name="danger">#EF4444</color>
+
+
+    <color name="splash1">#0F1C5C</color>
+    <color name="splash2">#1F49D8</color>
+    <color name="splash3">#4AA3FF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="blue_active">#4FACFE</color>
+    <color name="red">#FF0000</color>
+
+
+
+
+</resources>

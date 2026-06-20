@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ප්‍රධාන Gradient පසුබිම -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="135"
+                android:endColor="#448AFF"
+                android:startColor="#1A5CFF" />
+        </shape>
+    </item>
+
+    <!-- ඉහළ වම්පස ඇති විශාල රවුම -->
+    <item
+        android:top="-100dp"
+        android:left="-100dp"
+        android:width="300dp"
+        android:height="300dp">
+        <shape android:shape="oval">
+            <solid android:color="#20FFFFFF" /> <!-- ඉතාමත් ලා සුදු පැහැය (Transparency සහිතව) -->
+        </shape>
+    </item>
+
+    <!-- පහළ දකුණු පස ඇති විශාල රවුම -->
+    <item
+        android:bottom="-150dp"
+        android:right="-150dp"
+        android:width="400dp"
+        android:height="400dp">
+        <shape android:shape="oval">
+            <solid android:color="#15FFFFFF" />
+        </shape>
+    </item>
+
+</layer-list>

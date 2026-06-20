@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MediGo</string>
+    <string name="side_nav_home">මුල් පිටුව</string>
+    <string name="side_nav_find_doctor">වෛද්‍යවරයකු සොයන්න</string>
+    <string name="side_nav_my_appointments">මගේ ඇපොයින්ට්මන්ට්</string>
+    <string name="side_nav_my_bookings">මගේ බුකින්</string>
+    <string name="side_nav_profile">ගිණුම</string>
+    <string name="side_nav_settings">සැකසුම්</string>
+    <string name="side_nav_logout">සිටුමෙන් ඉවත් වන්න</string>
+    <string name="side_nav_login">ලොගින් වන්න</string>
+    <string name="bottom_nav_home">මුල් පිටුව</string>
+    <string name="bottom_nav_my_bookings">බුකින්</string>
+    <string name="bottom_nav_profile">ගිණුම</string>
+    <string name="bottom_nav_title_category">වර්ගීකරණය</string>
+    <string name="search_services_or_doctors">සේවාවන් හෝ වෛද්‍යවරුන් සොයන්න</string>
+</resources>

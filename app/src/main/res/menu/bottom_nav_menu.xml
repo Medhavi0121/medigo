@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/bottom_nav_home"
+        android:icon="@drawable/family_home_24px"
+        android:title="@string/bottom_nav_home" />
+
+    <item
+        android:id="@+id/bottom_nav_category"
+        android:icon="@drawable/perm_contact_calendar_24px"
+        android:title="@string/bottom_nav_title_category" />
+
+    <item
+        android:id="@+id/bottom_nav_my_bookings"
+        android:icon="@drawable/today_24px"
+        android:title="@string/bottom_nav_my_bookings" />
+
+    <item
+        android:id="@+id/bottom_nav_profile"
+        android:icon="@drawable/person_raised_hand_24px"
+        android:title="@string/bottom_nav_profile" />
+
+
+</menu>
